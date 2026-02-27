@@ -5,7 +5,8 @@ This wiki serves as a notebook for the [Hierarchical CNN Zooplankton Classifier]
 ## Contents
 
 ### Background
-- [Why a Zooplankton Classifier?](wiki/Why-a-Zooplankton-Classifier)
+- [[Why a Zooplankton Classifier?]]
+- [[Meeting Notes (Feb. 25, 2026)]]
 
 ### Architecture & Design
 *Coming soon*
