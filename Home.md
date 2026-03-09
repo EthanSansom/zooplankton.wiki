@@ -16,3 +16,6 @@ This wiki serves as a notebook for the [Hierarchical CNN Zooplankton Classifier]
 
 ### References
 *Coming soon*
+
+### Resources
+- The [HiClass](https://hiclass.readthedocs.io/en/latest/introduction/what.html) Python library provides scikit-learn compatible implementations of hierarchical classifiers, including approaches for a: Local Classifier per Level, Local Classifier per Node, Local Classifier per Parent Node, and a Flat Classifier.
