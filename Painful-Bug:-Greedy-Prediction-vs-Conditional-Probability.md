@@ -1,7 +1,7 @@
 ## Context
 
 Consider a simple hierarchy from a subset of EMNIST classes `{O, Q, 0, C, l, 1}`:
-- `root : [round, fiber]`
+- `root : [round, straight]`
 - `round : [O, Q, 0, C]`
 - `straight : [l, 1]`
 
