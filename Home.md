@@ -9,7 +9,7 @@ This wiki serves as a notebook for the [Hierarchical CNN Zooplankton Classifier]
 - [[Meeting Notes (Feb. 25, 2026)]]
 
 ### Architecture & Design
-*Coming soon*
+- [[Painful Bug: Greedy Prediction vs Conditional Probability]]
 
 ### Experiments & Results
 *Coming soon*
