@@ -10,6 +10,7 @@ This wiki serves as a notebook for the [Hierarchical CNN Zooplankton Classifier]
 
 ### Architecture & Design
 - [[Painful Bug: Greedy Prediction vs Conditional Probability]]
+- [[Repository Style Guide]]
 
 ### Experiments & Results
 *Coming soon*
